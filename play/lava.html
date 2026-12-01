@@ -25,8 +25,8 @@
 
     <section class="hud" aria-label="状态">
       <div class="badge">
-        <span class="badge-label">坚持</span>
-        <span class="badge-value" id="time">0</span>
+        <span class="badge-label">关卡</span>
+        <span class="badge-value" id="level">1/2</span>
       </div>
       <div class="badge">
         <span class="badge-label">最高</span>
@@ -39,11 +39,11 @@
     </section>
 
     <section class="play-wrap" aria-label="岩浆关卡">
-      <canvas id="game" aria-label="地板是岩浆，跳上平台求生"></canvas>
+      <canvas id="game" aria-label="跳向终点石台，躲开上涨岩浆"></canvas>
       <div id="overlay" class="overlay">
         <p class="overlay-title" id="overlay-title">地板是岩浆！</p>
-        <p class="overlay-sub" id="overlay-sub">跳上石台躲开上涨的岩浆，踩到碎石台要快点离开</p>
-        <button type="button" class="overlay-btn" id="start">开始跳跃</button>
+        <p class="overlay-sub" id="overlay-sub">跳上石台躲开岩浆，冲到发光终点就能过关，还有第二关等你</p>
+        <button type="button" class="overlay-btn" id="start">开始第 1 关</button>
       </div>
     </section>
 
@@ -53,7 +53,7 @@
       <button type="button" class="ctrl" id="right">→</button>
     </section>
 
-    <p class="hint" id="hint">左右移动 · 可二段跳 · 躲开岩浆</p>
+    <p class="hint" id="hint">左右移动 · 二段跳 · 冲向终点石台</p>
   </main>
 
   <script src="lava/game.js"></script>
