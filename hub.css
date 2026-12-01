@@ -200,6 +200,10 @@ body {
   background: linear-gradient(135deg, #e8f4ff 0%, #c8e4ff 100%);
 }
 
+.game-card.lava {
+  background: linear-gradient(135deg, #ffe0c8 0%, #ffb080 100%);
+}
+
 .preview {
   width: 78px;
   height: 78px;
@@ -630,6 +634,42 @@ body {
   height: 12px;
   border-radius: 50%;
   background: linear-gradient(180deg, #7ec8ff, #3db7ff);
+}
+
+.preview.lava-mini {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr auto;
+  gap: 5px;
+  padding: 10px;
+  place-items: center;
+  background: rgba(60, 24, 12, 0.25);
+}
+
+.preview.lava-mini .plat {
+  width: 22px;
+  height: 8px;
+  border-radius: 4px;
+  background: linear-gradient(180deg, #e0c0a0, #8a7050);
+}
+
+.preview.lava-mini .hero {
+  width: 12px;
+  height: 16px;
+  border-radius: 5px;
+  background: linear-gradient(180deg, #ffe0c8 40%, #3db7ff 41%);
+}
+
+.preview.lava-mini .magma {
+  grid-column: 1 / -1;
+  width: 100%;
+  height: 12px;
+  border-radius: 6px;
+  background: linear-gradient(180deg, #ffb040, #ff5a2a 55%, #c43010);
+}
+
+.preview.lava-mini .ember {
+  display: none;
 }
 
 .meta h2 {
