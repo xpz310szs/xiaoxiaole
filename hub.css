@@ -204,6 +204,10 @@ body {
   background: linear-gradient(135deg, #ffe0c8 0%, #ffb080 100%);
 }
 
+.game-card.prank {
+  background: linear-gradient(135deg, #ffe8f4 0%, #ffc0de 100%);
+}
+
 .preview {
   width: 78px;
   height: 78px;
@@ -670,6 +674,47 @@ body {
 
 .preview.lava-mini .ember {
   display: none;
+}
+
+.preview.prank-mini {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 5px;
+  padding: 10px;
+  place-items: center;
+  background: rgba(255, 120, 170, 0.18);
+}
+
+.preview.prank-mini .shirt {
+  width: 18px;
+  height: 16px;
+  border-radius: 4px 4px 6px 6px;
+  background: linear-gradient(180deg, #7ec8ff, #3db7ff);
+}
+
+.preview.prank-mini .stain {
+  width: 12px;
+  height: 10px;
+  border-radius: 50%;
+  background: #8b5a2b;
+  opacity: 0.85;
+}
+
+.preview.prank-mini .plate {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #fff, #d8d8e4);
+  border: 1px solid #fff;
+}
+
+.preview.prank-mini .bubble {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 4px 2px 0 rgba(255, 255, 255, 0.55);
 }
 
 .meta h2 {
