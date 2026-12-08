@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="google" content="notranslate" />
+  <title>星钻整蛊</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Noto+Sans+SC:wght@500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="prank/styles.css" />
+</head>
+<body>
+  <div class="bg" aria-hidden="true"></div>
+
+  <main class="stage">
+    <header class="top-bar">
+      <a class="back-link" href="./" target="_parent">← 大厅</a>
+      <div class="logo-block">
+        <p class="logo-en">STAR PRANK</p>
+        <h1 class="logo">星钻整蛊</h1>
+      </div>
+      <button type="button" class="icon-btn" id="mute" aria-label="声音">♪</button>
+    </header>
+
+    <section class="hud" aria-label="状态">
+      <div class="badge">
+        <span class="badge-label">关卡</span>
+        <span class="badge-value" id="level">1/2</span>
+      </div>
+      <div class="badge wide">
+        <span class="badge-label">洁净</span>
+        <div class="bar" aria-hidden="true"><i id="bar-fill"></i></div>
+        <span class="badge-value" id="clean-pct">0%</span>
+      </div>
+      <div class="badge">
+        <span class="badge-label">得分</span>
+        <span class="badge-value" id="score">0</span>
+      </div>
+    </section>
+
+    <section class="play-wrap" aria-label="整蛊清理">
+      <canvas id="game" aria-label="滑动海绵清理污渍"></canvas>
+      <div id="overlay" class="overlay">
+        <p class="overlay-title" id="overlay-title">整蛊清理挑战</p>
+        <p class="overlay-sub" id="overlay-sub">第 1 关洗衣服，第 2 关洗碗。擦一擦，觉得差不多就点「洗好了」</p>
+        <button type="button" class="overlay-btn" id="start">开始洗衣服</button>
+      </div>
+    </section>
+
+    <section class="tools" aria-label="工具">
+      <button type="button" class="tool active" id="tool-sponge">
+        <span class="tool-icon" aria-hidden="true">🧽</span>
+        <span>海绵</span>
+      </button>
+      <button type="button" class="tool" id="tool-soap">
+        <span class="tool-icon" aria-hidden="true">🧴</span>
+        <span>清洁剂</span>
+      </button>
+      <button type="button" class="tool done" id="tool-done">
+        <span class="tool-icon" aria-hidden="true">✅</span>
+        <span>洗好了</span>
+      </button>
+    </section>
+
+    <p class="hint" id="hint">可以擦一点，然后点「洗好了」交卷</p>
+  </main>
+
+  <div id="toast" class="toast" role="status"></div>
+
+  <script src="prank/game.js"></script>
+</body>
+</html>
